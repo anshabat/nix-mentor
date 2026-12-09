@@ -153,9 +153,9 @@ You'll make these in the week they come up. Write the reasoning down (PR descrip
 - **One PR per feature**, from a feature branch into `main`. Small PRs are easier to review — open them as soon as a feature is ready, don't wait for the call.
 - **Weekly call:** every Wednesday 14:00, 60 min. Next call 2026-12-16 (still week 1). No calls Dec 23 and Dec 30 — I'm on vacation until the end of the year; keep opening PRs, reviews may be slower. Week 2 starts with the call on 2027-01-06.
 - **PR description** follows `.github/pull_request_template.md`: description, implementation details, test results, design link.
-- **Solution Design** for medium/complex features: _to be agreed_.
+- **Solution Design** for medium/complex features: yes, short — one page from `docs/design/_template.md`, added with the PR (in `docs/design/`). Small features: the PR description is enough.
 - **Review:** I review PRs asynchronously, in my free time, as comments on GitHub; on the call we discuss the open points and what's next.
-- **Questions between sessions:** _to be agreed_.
+- **Questions between sessions:** Telegram for quick "I'm stuck" questions; GitHub (PR comments, issues) for anything about code or decisions, so it stays next to the code.
 
 ## 9. Week by week
 
@@ -204,7 +204,7 @@ A running NestJS skeleton of the pet project with a clear modular structure, API
 - [ ] `docker-compose.yml` with Postgres
 
 #### Design doc
-If we use Solution Design: none — short README section describing the module structure.
+Design doc: none — short README section describing the module structure.
 
 ### Week 2 — PostgreSQL and Data Modeling
 
@@ -246,7 +246,7 @@ A normalized relational schema for the core domain with migrations and working C
 - [ ] CRUD endpoints for tasks
 
 #### Design doc
-If we use Solution Design: ERD.
+Design doc: ERD.
 
 ### Week 3 — Authentication and Authorization
 
@@ -287,7 +287,7 @@ Only authenticated users can work with projects and tasks, and only within proje
 - [ ] Creating projects and tasks as an authenticated user
 
 #### Design doc
-If we use Solution Design: Solution Design + sequence diagram for login and token refresh.
+Design doc: Solution Design + sequence diagram for login and token refresh.
 
 ### Week 4 — Task Workflow, Testing and CI
 
@@ -327,7 +327,7 @@ The full MVP: tasks can be assigned, moved through statuses and discussed, cover
 - [ ] GitHub Actions running tests and build on every PR
 
 #### Design doc
-If we use Solution Design: Solution Design + test plan.
+Design doc: Solution Design + test plan.
 
 ### Week 5 — RabbitMQ and Event-Driven Architecture
 
@@ -375,7 +375,7 @@ Assigning a task publishes an event that a separate Notification Worker processe
 - [ ] Live notifications over SSE
 
 #### Design doc
-If we use Solution Design: Solution Design + sequence diagram (event → worker → SSE) + event contract; ADR on the Transactional Outbox.
+Design doc: Solution Design + sequence diagram (event → worker → SSE) + event contract; ADR on the Transactional Outbox.
 
 ### Week 6 — MongoDB, NoSQL and WebSockets
 
@@ -418,7 +418,7 @@ Task history built as a second consumer of task events, with a reasoned choice o
 - [ ] Short note: SSE (notifications) vs WebSocket (comments) — why each fits its feature
 
 #### Design doc
-If we use Solution Design: ADR "why MongoDB here (or not)".
+Design doc: ADR "why MongoDB here (or not)".
 
 ### Week 7 — Redis, Performance and Worker Threads
 
@@ -466,7 +466,7 @@ Measured performance improvements: one justified cache, rate limiting, at least 
 - [ ] CSV import of team members in a worker thread, with before/after event-loop measurement
 
 #### Design doc
-If we use Solution Design: ADR for the cache; Solution Design for the import (worker thread vs queue job).
+Design doc: ADR for the cache; Solution Design for the import (worker thread vs queue job).
 
 ### Week 8 — Docker, Deployment and Production Readiness
 
@@ -511,4 +511,4 @@ The system runs in containers, is deployed to a test environment and has an hone
 - [ ] Mentorship retrospective
 
 #### Design doc
-If we use Solution Design: final architecture review document.
+Design doc: final architecture review document.
