@@ -155,7 +155,7 @@ You'll make these in the week they come up. Write the reasoning down (PR descrip
 - **PR description** follows `.github/pull_request_template.md`: description, implementation details, test results, design link.
 - **Solution Design** for medium/complex features: yes, short — one page from `docs/design/_template.md`, added with the PR (in `docs/design/`). Small features: the PR description is enough.
 - **Review:** I review PRs asynchronously, in my free time, as comments on GitHub; on the call we discuss the open points and what's next.
-- **Questions between sessions:** Telegram for quick "I'm stuck" questions; GitHub (PR comments, issues) for anything about code or decisions, so it stays next to the code.
+- **Questions between sessions:** Google Meet (work account) for quick "I'm stuck" questions; GitHub (PR comments, issues) for anything about code or decisions, so it stays next to the code.
 
 ## 9. Week by week
 
