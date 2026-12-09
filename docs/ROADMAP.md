@@ -151,7 +151,7 @@ You'll make these in the week they come up. Write the reasoning down (PR descrip
 ## 8. How we work
 
 - **One PR per feature**, from a feature branch into `main`. Small PRs are easier to review — open them as soon as a feature is ready, don't wait for the call.
-- **Weekly call:** every Wednesday 14:00, 60 min. Next call 2026-12-16 (still week 1); week 2 starts 2027-01-06.
+- **Weekly call:** every Wednesday 14:00, 60 min. Next call 2026-12-16 (still week 1). No calls Dec 23 and Dec 30 — I'm on vacation until the end of the year; keep opening PRs, reviews may be slower. Week 2 starts with the call on 2027-01-06.
 - **PR description** follows `.github/pull_request_template.md`: description, implementation details, test results, design link.
 - **Solution Design** for medium/complex features: _to be agreed_.
 - **Review:** I review PRs asynchronously, in my free time, as comments on GitHub; on the call we discuss the open points and what's next.
