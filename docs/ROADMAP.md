@@ -6,7 +6,7 @@ This is a **map**, not a specification. It shows where the project is heading so
 
 ## 1. What we are building
 
-A simplified project management system (Jira/Trello-like). Screens: [page design](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm) ([Figma](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs)).
+A simplified project management system (Jira/Trello-like). Screens: [page design in Figma](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs).
 
 **Backend only.** The design is a reference for what the API must support — we don't build a frontend. Swagger at `/docs` is the client; real-time features are tested with curl / Postman.
 
@@ -186,8 +186,8 @@ A running NestJS skeleton of the pet project with a clear modular structure, API
 
 #### Practical Tasks
 - Scope: backend only. The page design is a reference for what the API must support; there is no frontend. Swagger at `/docs` is the client; real-time features (weeks 5–6) are tested with curl / Postman.
-- Screens: whole [page design](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm) — the target product.
-- Go through the [page design](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm) and write down, per screen, what the backend must provide (input for the week 2 data model).
+- Screens: whole [page design](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs) — the target product.
+- Go through the [page design](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs) and write down, per screen, what the backend must provide (input for the week 2 data model).
 - Create the GitHub repository with `main` and a feature-branch workflow; add the PR template.
 - Generate the NestJS app with TypeScript strict mode, ESLint and Prettier.
 - Lay out feature modules (users, projects, tasks) with an empty controller/service each.
@@ -227,11 +227,11 @@ A normalized relational schema for the core domain with migrations and working C
 - Entity relationships
 
 #### Practical Tasks
-- Screens: [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main), [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail), [Members](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Members).
-- [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main): list projects of a team (sidebar), create a project (+ New project).
-- [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main): list tasks of a project filtered by status / assignee / priority; create a task (+ New task).
-- [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail): read, update (title, description) and delete a task.
-- [Members](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Members): teams, project membership and roles in the schema (no access checks yet).
+- Screens: [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5), [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135), [Members](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-238).
+- [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5): list projects of a team (sidebar), create a project (+ New project).
+- [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5): list tasks of a project filtered by status / assignee / priority; create a task (+ New task).
+- [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135): read, update (title, description) and delete a task.
+- [Members](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-238): teams, project membership and roles in the schema (no access checks yet).
 - Choose TypeORM or Prisma and record the reason.
 - Draw the ERD: users, teams, projects, project memberships, tasks.
 - Create entities and the first migrations; no `synchronize: true`.
@@ -270,10 +270,10 @@ Only authenticated users can work with projects and tasks, and only within proje
 - Input validation and security (password hashing, OWASP basics)
 
 #### Practical Tasks
-- Screens: [Sign in / Register](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-SignIn), [Members](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Members), [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main).
-- [Sign in / Register](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-SignIn): register, log in, refresh, log out.
-- [Members](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Members): add / remove a member, change role — owners only.
-- [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main): the sidebar shows only projects the user is a member of; non-members get 403/404 on project and task endpoints.
+- Screens: [Sign in / Register](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-361), [Members](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-238), [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5).
+- [Sign in / Register](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-361): register, log in, refresh, log out.
+- [Members](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-238): add / remove a member, change role — owners only.
+- [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5): the sidebar shows only projects the user is a member of; non-members get 403/404 on project and task endpoints.
 - Registration with hashed passwords; login returning access and refresh tokens.
 - Refresh-token endpoint and logout.
 - Global auth guard with a public-route decorator.
@@ -309,9 +309,9 @@ The full MVP: tasks can be assigned, moved through statuses and discussed, cover
 - GitHub Actions and CI pipelines
 
 #### Practical Tasks
-- Screens: [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main), [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail).
-- [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main): move a task between columns = status change, only allowed transitions.
-- [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail): assignee (project members only), priority, comments list and add; comment count on Board cards.
+- Screens: [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5), [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135).
+- [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5): move a task between columns = status change, only allowed transitions.
+- [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135): assignee (project members only), priority, comments list and add; comment count on Board cards.
 - Task assignment to a project member.
 - Statuses with allowed transitions; priorities.
 - Comments on tasks.
@@ -355,8 +355,8 @@ Assigning a task publishes an event that a separate Notification Worker processe
 - Server-Sent Events (SSE), NestJS `@Sse()`
 
 #### Practical Tasks
-- Screens: [Notifications](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Notifications), bell badge on every page.
-- [Notifications](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Notifications): "assigned you", "commented on", "added you to project" notifications; list, mark one / all as read, unread count for the badge.
+- Screens: [Notifications](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-386), bell badge on every page.
+- [Notifications](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-386): "assigned you", "commented on", "added you to project" notifications; list, mark one / all as read, unread count for the badge.
 - Add RabbitMQ to Docker Compose.
 - Publish `task.assigned` with a documented contract.
 - Notification Worker as a separate process consuming the event.
@@ -400,13 +400,13 @@ Task history built as a second consumer of task events, with a reasoned choice o
 - Rooms, authentication on connect, reconnects
 
 #### Practical Tasks
-- Screens: [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail) → History section.
-- [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail): history entries — status, priority and assignee changes, task created — newest first.
+- Screens: [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135) → History section.
+- [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135): history entries — status, priority and assignee changes, task created — newest first.
 - Write the ADR first: Postgres table vs MongoDB collection for task history.
 - If justified, add MongoDB to Docker Compose.
 - Consume task events and store history entries.
 - Expose `GET /tasks/:id/history`.
-- [Task detail](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-TaskDetail) → Comments: live comments over WebSockets. A gateway where a client joins a room per task (project members only); every new comment is broadcast to everyone viewing that task.
+- [Task detail](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-135) → Comments: live comments over WebSockets. A gateway where a client joins a room per task (project members only); every new comment is broadcast to everyone viewing that task.
 - The comment is still saved through the same service as the REST endpoint — one write path, two ways to deliver.
 - Test with two clients (Postman WebSocket tab or a small script); no frontend.
 
@@ -445,16 +445,16 @@ Measured performance improvements: one justified cache, rate limiting, at least 
 - Long-running jobs: 202 Accepted + job status
 
 #### Practical Tasks
-- Screens: [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main), [Sign in / Register](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-SignIn), bell badge.
-- Pick the cache candidate from the screens: the [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main) task list or the unread badge count — measure first.
-- [Sign in / Register](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-SignIn): rate-limit log-in attempts.
-- [Board](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Main): EXPLAIN the filtered task-list query, add the right index.
+- Screens: [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5), [Sign in / Register](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-361), bell badge.
+- Pick the cache candidate from the screens: the [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5) task list or the unread badge count — measure first.
+- [Sign in / Register](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-361): rate-limit log-in attempts.
+- [Board](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=5-5): EXPLAIN the filtered task-list query, add the right index.
 - Add Redis to Docker Compose.
 - Pick one read-heavy endpoint, measure it, cache it, measure again.
 - Invalidate the cache on writes (or via events).
 - Rate-limit the login endpoint.
 - Find one slow or N+1 query, compare EXPLAIN before and after.
-- [Members](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm#artboard-Members): import team members from a CSV file (e.g. `POST /teams/:id/members/import`, multipart). Parsing and validating thousands of rows (email format, duplicates, existing users) runs in a worker thread, not on the main thread.
+- [Members](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs?node-id=6-238): import team members from a CSV file (e.g. `POST /teams/:id/members/import`, multipart). Parsing and validating thousands of rows (email format, duplicates, existing users) runs in a worker thread, not on the main thread.
 - Return `202` with an import id; `GET /imports/:id` shows progress and per-row errors.
 - Prove it: measure `GET /health` latency during a large import with and without the worker thread.
 
@@ -492,7 +492,7 @@ The system runs in containers, is deployed to a test environment and has an hone
 - Architecture trade-offs
 
 #### Practical Tasks
-- Screens: all of the [page design](https://claude.ai/artifact/5TgtG31xqE8AarFFZBS4gm).
+- Screens: all of the [page design](https://www.figma.com/design/WgkCkjqLz5xsLqUyF2DWqs).
 - Walk every screen's backend needs against the test deployment (Swagger) as the final acceptance check, including the SSE and WebSocket flows.
 - Check SSE and WebSockets through the deployed proxy / load balancer (timeouts, upgrade headers, sticky sessions or a shared adapter).
 - Dockerfiles for the API and the Notification Worker.
