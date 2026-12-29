@@ -1,3 +1,5 @@
 node_modules
 dist
 tsconfig.build.tsbuildinfo
+docker/taskboard-db/data
+.env
